@@ -12,6 +12,9 @@
   },
   "author": "Max Stoiber",
   "license": "MIT",
+  "resolutions": {
+    "cross-spawn": "^7.1.1"
+  },
   "scripts": {
     "analyze:clean": "rimraf stats.json",
     "preanalyze": "npm run analyze:clean",
