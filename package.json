@@ -13,7 +13,8 @@
   "author": "Max Stoiber",
   "license": "MIT",
   "resolutions": {
-    "cross-spawn": "^7.1.1"
+    "cross-spawn": "^7.1.1",
+    "handlebars": "^4.7.10"
   },
   "scripts": {
     "analyze:clean": "rimraf stats.json",
